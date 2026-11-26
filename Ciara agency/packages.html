@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse a few of Ciara Agency’s favourite journeys and find inspiration for your next trip. Every itinerary can be made your own.">
+  <title>Journeys & packages — Ciara Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Ciara Agency home"><span class="brand-mark">C</span><span>ciara<span class="brand-light"> agency</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About us</a><a href="services.html">Services</a><a class="active" aria-current="page" href="packages.html">Packages</a><a class="nav-contact" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="page-hero packages-hero"><div class="page-hero-photo"></div><div class="page-hero-shade"></div><div class="page-hero-content"><p class="eyebrow eyebrow-light"><span></span> A LITTLE TRIP INSPIRATION</p><h1>Find your<br><em>kind of away.</em></h1><p>Start with a place that makes you curious. We’ll help with the rest.</p></div></section>
+    <section class="packages-section section-wrap">
+      <div class="packages-heading"><div><p class="eyebrow"><span></span> OUR JOURNEYS</p><h2>Pick a feeling.<br><em>We’ll find the place.</em></h2></div><p>Think of these as a starting point. Every journey can be tailored to the way you like to travel.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter journeys by travel style">
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All journeys</button>
+        <button class="filter-button" type="button" data-filter="coast" aria-pressed="false">By the water</button>
+        <button class="filter-button" type="button" data-filter="culture" aria-pressed="false">Culture & colour</button>
+        <button class="filter-button" type="button" data-filter="slow" aria-pressed="false">Slow escapes</button>
+      </div>
+      <div class="package-grid">
+        <article class="package-card" id="maldives" data-category="coast slow">
+          <a href="contact.html" class="package-image" aria-label="Plan a Maldives island escape">
+            <div class="package-slides" data-slideshow>
+              <img src="images/maldives1.jpg" alt="Turquoise water and a palm-lined island in the Maldives">
+              <img src="images/maldives2.jpg" alt="A second view of a Maldives island escape">
+              <img src="images/maldives3.jpg" alt="A third view of the Maldives">
+            </div><span>MALDIVES · 7 DAYS</span>
+          </a>
+          <div class="package-card-copy"><div><h3>Blue water, slow mornings</h3><span>Island days, made for unwinding</span></div><a href="contact.html" aria-label="Plan the Maldives journey">↗</a></div>
+        </article>
+        <article class="package-card" id="austria" data-category="culture slow">
+          <a href="contact.html" class="package-image" aria-label="Plan an Austria mountain escape">
+            <div class="package-slides" data-slideshow>
+              <img src="images/austria.jpg" alt="An Austrian village reflected in a mountain lake">
+              <img src="images/austria2.jpg" alt="A second view of the Austrian Alps">
+              <img src="images/austria3.jpg" alt="A third view of Austria">
+            </div><span>AUSTRIA · 8 DAYS</span>
+          </a>
+          <div class="package-card-copy"><div><h3>Alpine air, village life</h3><span>Mountain views and unhurried walks</span></div><a href="contact.html" aria-label="Plan the Austria journey">↗</a></div>
+        </article>
+        <article class="package-card" id="dubai" data-category="culture coast">
+          <a href="contact.html" class="package-image" aria-label="Plan a Dubai city escape">
+            <div class="package-slides" data-slideshow>
+              <img src="images/dubai1.jpg" alt="A view of Dubai">
+              <img src="images/dubai2.jpg" alt="A second view of Dubai">
+              <img src="images/dubai3.jpg" alt="A third view of Dubai">
+            </div><span>DUBAI · 6 DAYS</span>
+          </a>
+          <div class="package-card-copy"><div><h3>Dubai, between city and sea</h3><span>Skyline views, local finds, and beach time</span></div><a href="contact.html" aria-label="Plan the Dubai journey">↗</a></div>
+        </article>
+        <article class="package-card" id="newyork" data-category="culture">
+          <a href="contact.html" class="package-image" aria-label="Plan a New York city break">
+            <div class="package-slides" data-slideshow>
+              <img src="images/newyork1.jpg" alt="Manhattan streets in the evening light">
+              <img src="images/newyork2.jpg" alt="A second view of New York City">
+              <img src="images/newyork3.jpg" alt="A third view of New York City">
+            </div><span>NEW YORK · 5 DAYS</span>
+          </a>
+          <div class="package-card-copy"><div><h3>The city, your way</h3><span>Neighbourhoods, skyline, late nights</span></div><a href="contact.html" aria-label="Plan the New York journey">↗</a></div>
+        </article>
+        <article class="package-card" id="london" data-category="culture">
+          <a href="contact.html" class="package-image" aria-label="Plan a London city break">
+            <div class="package-slides" data-slideshow>
+              <img src="images/london1.jpg" alt="A view of London">
+              <img src="images/london2.jpg" alt="A second view of London">
+              <img src="images/london3.jpg" alt="A third view of London">
+            </div><span>LONDON · 5 DAYS</span>
+          </a>
+          <div class="package-card-copy"><div><h3>London, between the lines</h3><span>Local corners and classic sights</span></div><a href="contact.html" aria-label="Plan the London journey">↗</a></div>
+        </article>
+        <article class="package-card" id="japan" data-category="culture slow">
+          <a href="contact.html" class="package-image" aria-label="Plan a Tokyo and Kyoto journey">
+            <div class="package-slides" data-slideshow>
+              <img src="images/tokyo.jpg" alt="Tokyo city lights">
+              <img src="images/tokyo%20(2).jpg" alt="A second view of Tokyo">
+              <img src="images/kyoto.jpg" alt="A quiet street in Kyoto">
+            </div><span>JAPAN · 9 DAYS</span>
+          </a>
+          <div class="package-card-copy"><div><h3>Tokyo to Kyoto</h3><span>Big-city energy, quieter moments</span></div><a href="contact.html" aria-label="Plan the Japan journey">↗</a></div>
+        </article>
+      </div>
+      <p class="packages-note">Each destination photo changes every three seconds. These sample journeys are a starting point; trip length and details are planned with you.</p>
+    </section>
+    <section class="closing-cta section-wrap"><div><p class="eyebrow"><span></span> YOUR PLACE, YOUR PACE</p><h2>Let’s make it<br><em>personal.</em></h2></div><div><p class="cta-copy">Have a place in mind? Or no idea where to begin? Either way, we’re all ears.</p><a class="button button-dark" href="contact.html">Plan your journey <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">C</span><span>ciara<span class="brand-light"> agency</span></span></a><p>Go well. Come back changed.</p><div class="footer-links"><a href="about.html">About</a><a href="services.html">Services</a><a href="packages.html">Packages</a><a href="contact.html">Contact</a></div><small>© <span data-year></span> Ciara Agency. Made for the journey.</small></footer>
+</body>
+</html>

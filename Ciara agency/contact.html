@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tell Ciara Agency what you’re dreaming about and start planning a personal journey.">
+  <title>Contact — Ciara Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header contact-header">
+    <a class="brand" href="index.html" aria-label="Ciara Agency home"><span class="brand-mark">C</span><span>ciara<span class="brand-light"> agency</span></span></a>
+    <div class="contact-socials" aria-label="Contact links">
+      <a href="tel:+254733341917" aria-label="Call Ciara Agency at +254 733 341 917">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/prettyluh_sheshi?jplx=eHdhd2tjejU3YTFs" aria-label="Visit Ciara Agency on Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://wa.me/254733341917" aria-label="Chat with Ciara Agency on WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L4 20l.9-3.7a8.5 8.5 0 1 1 15.6-4.7Z"/><path d="M8.7 7.8c.2-.4.4-.5.7-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.8c-.2.2-.2.4 0 .7.5.8 1.2 1.4 2 1.9.3.2.5.2.7 0l.8-.7c.2-.2.4-.2.7-.1l1.8.8c.3.1.4.3.4.5 0 .3-.1.6-.4.9-.4.4-1 .7-1.6.7-1 0-2.2-.6-3.7-2-1.5-1.4-2.3-2.8-2.3-3.8 0-.6.3-1.2.8-1.7Z"/></svg>
+      </a>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About us</a><a href="services.html">Services</a><a href="packages.html">Packages</a><a class="nav-contact active" aria-current="page" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="contact-top section-wrap"><div class="contact-heading"><p class="eyebrow"><span></span> YOUR NEXT JOURNEY BEGINS HERE</p><h1>Tell us what<br>you’re <em>dreaming.</em></h1><p>Have a destination in mind, or just a feeling you want to chase? We’d love to hear about it.</p><div class="contact-aside"><span>GOOD TRIPS START WITH A CONVERSATION</span><span class="aside-line"></span><span>01 / HELLO</span></div></div>
+      <div class="contact-form-wrap"><h2>Let’s start with a hello.</h2><p>Share a few details and we’ll be in touch about your travel plans.</p>
+        <form class="contact-form" id="contact-form">
+          <div class="form-pair"><label>Your name<input name="name" autocomplete="name" required placeholder="What should we call you?"></label><label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label></div>
+          <label>Where are you dreaming of?<input name="destination" placeholder="A place, a region, or 'surprise me'"></label>
+          <div class="form-pair"><label>When are you thinking?<input name="dates" placeholder="A month, a season, or flexible"></label><label>Who’s coming along?<select name="travellers"><option value="">Select one</option><option>Just me</option><option>Two of us</option><option>Family</option><option>Friends</option><option>Not sure yet</option></select></label></div>
+          <label>What would make this trip special?<textarea name="message" rows="4" placeholder="Tell us a little about the trip you have in mind…"></textarea></label>
+          <button class="button button-dark form-submit" type="submit">Send your note <span aria-hidden="true">↗</span></button>
+          <p class="form-note" id="form-note" role="status" aria-live="polite">Demo form: submissions aren’t delivered until an inbox or booking service is connected.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">C</span><span>ciara<span class="brand-light"> agency</span></span></a><p>Go well. Come back changed.</p><div class="footer-links"><a href="about.html">About</a><a href="services.html">Services</a><a href="packages.html">Packages</a><a href="contact.html">Contact</a></div><small>© <span data-year></span> Ciara Agency. Made for the journey.</small></footer>
+</body>
+</html>
